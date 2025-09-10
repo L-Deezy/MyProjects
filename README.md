@@ -1,0 +1,2 @@
+# Mario Kart Sim
+This simulation focuses purely on the racing aspect, with no items or power-ups involved. Players' racing skills are put to the test as the race progresses, managed and maintained using a priority queue implemented as a binary min-heap. The simulation models player turns and race order dynamically, replicating the competitive tension of a Mario Kart race without the chaos of items.
